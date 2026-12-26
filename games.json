@@ -1,0 +1,46 @@
+{
+    "launcherSha": "4c4800f2fcc84e6f2aa3ac119cfcb5129dd4ebb855d72fcf3a82f0323e952503",
+    "launcherSize": 5458944,
+    "games": [
+        {
+            "id": "PaperFestival",
+            "name": "PaperFestival",
+            "desc": "꽃가루로 뒤덮인 곳을 치우는 1인칭 청소 게임",
+            "manifest": "latest.json",
+            "image": "art/PaperFestival.jpg",
+            "imageSha": "22d2f735c30a11071a0336dffc556f74263b4783e1a0731cb158b28eddd31653",
+            "icon": "art/PaperFestival.png",
+            "iconSha": "18e05f1932131e959a688258c247c7dba9376a8051bd772f686ad5bc63887106"
+        },
+        {
+            "id": "CashRush",
+            "name": "CashRush",
+            "desc": "조폐기를 눌러 돈을 찍어 내는 클리커 게임",
+            "manifest": "CashRush.json",
+            "image": "art/CashRush.jpg",
+            "imageSha": "cdd2213d90d7bf71b92a8a2c18a1741ae4e37c510ce5038401b293e803644f4a",
+            "icon": "art/CashRush.png",
+            "iconSha": "192d2ce590e0814f03219dfdcc9cdf8055999f3846ec90403edca438d2850622"
+        },
+        {
+            "id": "JellyPot",
+            "name": "Jelly Pot",
+            "desc": "병 속에서 튀는 슬라임으로 젤리를 모으는 방치형 게임",
+            "manifest": "JellyPot.json",
+            "image": "art/JellyPot.jpg",
+            "imageSha": "f8f7012570c1a931156b2903f513873e24aa191bac5db7de0d5fd4b0b0eb0586",
+            "icon": "art/JellyPot.png",
+            "iconSha": "847cc9e823d9c363f3ad740b1892421aba9c143399329d5bef1bc4bb4faacfdc"
+        },
+        {
+            "id": "Emberroot",
+            "name": "Emberroot",
+            "desc": "꺼진 불씨를 찾아 땅을 파고 보스를 쓰러뜨리는 2D 탐험 게임",
+            "manifest": "Emberroot.json",
+            "image": "art/Emberroot.jpg",
+            "imageSha": "f18c9ca24ba14917d407b6c507fbfe40563a0fbdc11bfaa8c22e06644171a952",
+            "icon": "art/Emberroot.png",
+            "iconSha": "9dd6a2f6a987a4fa30eafc2d2370c590027b99d4e095ad9b5bc045925df574d1"
+        }
+    ]
+}
